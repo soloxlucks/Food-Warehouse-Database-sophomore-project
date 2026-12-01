@@ -619,7 +619,6 @@ Warehouse Project/
 ├── Datastorage.py
 ├── Errors.py
 ├── Warehouse.db
-└── Screenshot 2026-12-01 192042.png
 ```
 ## Appendix B. Screenshots
 
